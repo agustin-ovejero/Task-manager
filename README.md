@@ -1,7 +1,7 @@
 # Task Lab
 
 Laboratorio de pruebas accesible para aprender Playwright con TypeScript. La app usa estado local y `localStorage`; no tiene backend real.
-
+> Agregando un hola
 ## Arranque
 
 ```bash
